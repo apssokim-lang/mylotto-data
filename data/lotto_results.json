@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 593,
+    "storeBackfillCursorRound": 591,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-11-30T09:35:49+09:00",
+    "lastCheckedAt": "2026-12-01T17:38:40+09:00",
     "latestOfficialRound": 1252,
     "recentReconcileCount": 60,
     "changedRounds": [
-      595,
-      594
+      593,
+      592
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "595": "ok-official-json-api:6",
-      "594": "ok-official-json-api:9"
+      "593": "ok-official-json-api:3",
+      "592": "ok-official-json-api:5"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      595,
-      594
+      593,
+      592
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -55631,12 +55631,31 @@
         },
         "totalSalesAmount": null
       },
-      "stores": [],
+      "stores": [
+        {
+          "name": "로또복권",
+          "method": "수동",
+          "address": "서울 광진구 긴고랑로 38"
+        },
+        {
+          "name": "GS25(대구교대점)",
+          "method": "자동",
+          "address": "대구 남구 중앙대로 216 GS25 대구교대점"
+        },
+        {
+          "name": "세븐일레븐 안산역점",
+          "method": "수동",
+          "address": "경기 안산시 단원구 중앙대로 457 102호"
+        }
+      ],
       "dataSource": {
         "winning": "pyony-round-page",
         "firstPrize": "pyony-round-page",
         "firstWinnerCount": "pyony-round-page",
-        "secondWinnerCount": "pyony-round-page"
+        "secondWinnerCount": "pyony-round-page",
+        "stores": "dhlottery-official-winning-store-json-api",
+        "storesVerifiedAt": "2026-12-01T17:38:40+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -55663,12 +55682,41 @@
         },
         "totalSalesAmount": null
       },
-      "stores": [],
+      "stores": [
+        {
+          "name": "가판대",
+          "method": "자동",
+          "address": "서울 도봉구 도봉로 946-1 도봉산역 1번출구앞 가판대"
+        },
+        {
+          "name": "CU(달동초이스점)",
+          "method": "자동",
+          "address": "울산 남구 화합로125번길 9"
+        },
+        {
+          "name": "문구백화점",
+          "method": "수동",
+          "address": "경기 광주시 중앙로 120"
+        },
+        {
+          "name": "일등로또방",
+          "method": "자동",
+          "address": "전북 전주시 완산구 장승배기로 203"
+        },
+        {
+          "name": "CU(거제해금강)",
+          "method": "자동",
+          "address": "경남 거제시 중곡로 15"
+        }
+      ],
       "dataSource": {
         "winning": "pyony-round-page",
         "firstPrize": "pyony-round-page",
         "firstWinnerCount": "pyony-round-page",
-        "secondWinnerCount": "pyony-round-page"
+        "secondWinnerCount": "pyony-round-page",
+        "stores": "dhlottery-official-winning-store-json-api",
+        "storesVerifiedAt": "2026-12-01T17:38:40+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
