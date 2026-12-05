@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 585,
+    "storeBackfillCursorRound": 583,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,33 +39,150 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-05T10:09:49+09:00",
-    "latestOfficialRound": 1252,
+    "lastCheckedAt": "2026-12-06T04:05:13+09:00",
+    "latestOfficialRound": 1253,
     "recentReconcileCount": 60,
     "changedRounds": [
-      587,
-      586
+      1253,
+      585,
+      584
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "587": "ok-official-json-api:3",
-      "586": "ok-official-json-api:6"
+      "1253": "ok-official-json-api:15",
+      "585": "ok-official-json-api:5",
+      "584": "ok-official-json-api:3"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      587,
-      586
+      585,
+      584
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
     "storeBackfillMinimumRound": 1,
     "storeBackfillMode": "full-history-cursor"
   },
-  "latestRound": 1252,
+  "latestRound": 1253,
   "updatedAt": "2026-07-20T19:29:18+09:00",
   "results": [
+    {
+      "round": 1253,
+      "stores": [
+        {
+          "name": "일등명당로또방",
+          "method": "수동",
+          "address": "서울 성북구 화랑로 61 1층 2호(하월곡동)"
+        },
+        {
+          "name": "한삼인 홍제역점",
+          "method": "수동",
+          "address": "서울 서대문구 통일로 457"
+        },
+        {
+          "name": "로또박사",
+          "method": "자동",
+          "address": "서울 서대문구 통일로 169"
+        },
+        {
+          "name": "스파",
+          "method": "자동",
+          "address": "서울 노원구 동일로 1493 주공10단지종합상가111"
+        },
+        {
+          "name": "원바이원",
+          "method": "자동",
+          "address": "부산 중구 흑교로 18"
+        },
+        {
+          "name": "광땡복권",
+          "method": "자동",
+          "address": "부산 동구 초량중로 72"
+        },
+        {
+          "name": "정부청사복권",
+          "method": "자동",
+          "address": "대전 서구 대덕대로 325 스타게이트씨네몰1층1호"
+        },
+        {
+          "name": "이마트24울산삼산본동점",
+          "method": "수동",
+          "address": "울산 남구 돋질로 445"
+        },
+        {
+          "name": "로또24시편의점",
+          "method": "수동",
+          "address": "경기 안산시 단원구 달미로 85 1층101호"
+        },
+        {
+          "name": "바로전산",
+          "method": "자동",
+          "address": "경기 광명시 오리로 1000 (광명동)"
+        },
+        {
+          "name": "유천복권방",
+          "method": "반자동",
+          "address": "강원 강릉시 선수촌로 79-29 104호"
+        },
+        {
+          "name": "시민슈퍼",
+          "method": "수동",
+          "address": "충남 서산시 문화로 51 102호"
+        },
+        {
+          "name": "흥건슈퍼",
+          "method": "자동",
+          "address": "전북 전주시 완산구 거마평로 25 흥건슈퍼"
+        },
+        {
+          "name": "불국사명당복권",
+          "method": "수동",
+          "address": "경북 경주시 산업로 3033"
+        },
+        {
+          "name": "함안 복권방",
+          "method": "자동",
+          "address": "경남 함안군 함안대로 552 1층"
+        }
+      ],
+      "winning": {
+        "numbers": [
+          6,
+          12,
+          16,
+          20,
+          32,
+          41
+        ],
+        "bonus": 18
+      },
+      "prize": {
+        "first": {
+          "perGameAmount": 1681434985,
+          "winnerCount": 16
+        },
+        "second": {
+          "perGameAmount": 50380075,
+          "winnerCount": 89
+        },
+        "third": {
+          "perGameAmount": 1180265,
+          "winnerCount": 3799
+        },
+        "totalSalesAmount": 115131506000
+      },
+      "dataSource": {
+        "winning": "dhlottery-official-internal-json",
+        "prize": "dhlottery-official-internal-json",
+        "verifiedAt": "2026-12-06T04:05:11+09:00",
+        "stores": "dhlottery-official-winning-store-json-api",
+        "storesVerifiedAt": "2026-12-06T04:05:12+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
+      },
+      "date": "2026-12-05"
+    },
     {
       "round": 1252,
       "stores": [
@@ -56104,12 +56221,41 @@
         },
         "totalSalesAmount": null
       },
-      "stores": [],
+      "stores": [
+        {
+          "name": "9TO5공항점",
+          "method": "자동",
+          "address": "서울 강서구 송정로 61 1층"
+        },
+        {
+          "name": "복권명당",
+          "method": "자동",
+          "address": "대구 수성구 수성로 337 1층 동북편상가"
+        },
+        {
+          "name": "유연마트",
+          "method": "수동",
+          "address": "대전 동구 계족로 88"
+        },
+        {
+          "name": "로또복권",
+          "method": "수동",
+          "address": "경기 평택시 조개터로 17 1층 1호"
+        },
+        {
+          "name": "대박행진 복권랜드",
+          "method": "자동",
+          "address": "경기 파주시 금빛로 22 금촌프라자107호"
+        }
+      ],
       "dataSource": {
         "winning": "pyony-round-page",
         "firstPrize": "pyony-round-page",
         "firstWinnerCount": "pyony-round-page",
-        "secondWinnerCount": "pyony-round-page"
+        "secondWinnerCount": "pyony-round-page",
+        "stores": "dhlottery-official-winning-store-json-api",
+        "storesVerifiedAt": "2026-12-06T04:05:12+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -56136,12 +56282,31 @@
         },
         "totalSalesAmount": null
       },
-      "stores": [],
+      "stores": [
+        {
+          "name": "CU(소피텔점)",
+          "method": "자동",
+          "address": "서울 중구 동호로27길 25"
+        },
+        {
+          "name": "보람복권방",
+          "method": "수동",
+          "address": "울산 남구 화합로194번길 18-1"
+        },
+        {
+          "name": "대박행진 복권랜드",
+          "method": "자동",
+          "address": "경기 파주시 금빛로 22 금촌프라자107호"
+        }
+      ],
       "dataSource": {
         "winning": "pyony-round-page",
         "firstPrize": "pyony-round-page",
         "firstWinnerCount": "pyony-round-page",
-        "secondWinnerCount": "pyony-round-page"
+        "secondWinnerCount": "pyony-round-page",
+        "stores": "dhlottery-official-winning-store-json-api",
+        "storesVerifiedAt": "2026-12-06T04:05:13+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
