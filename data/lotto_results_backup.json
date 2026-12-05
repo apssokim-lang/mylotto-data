@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 589,
+    "storeBackfillCursorRound": 587,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-03T00:13:25+09:00",
+    "lastCheckedAt": "2026-12-04T04:47:20+09:00",
     "latestOfficialRound": 1252,
     "recentReconcileCount": 60,
     "changedRounds": [
-      591,
-      590
+      589,
+      588
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "591": "ok-official-json-api:5",
-      "590": "ok-official-json-api:6"
+      "589": "ok-official-json-api:5",
+      "588": "ok-official-json-api:4"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      591,
-      590
+      589,
+      588
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -55870,12 +55870,41 @@
         },
         "totalSalesAmount": null
       },
-      "stores": [],
+      "stores": [
+        {
+          "name": "종합가판점",
+          "method": "자동",
+          "address": "서울 동대문구 왕산로40길 6 건물 앞쪽 가판점 청량리역 5번출구 앞쪽"
+        },
+        {
+          "name": "보경식품",
+          "method": "자동",
+          "address": "서울 강북구 도봉로 211 1층"
+        },
+        {
+          "name": "천하명당",
+          "method": "수동",
+          "address": "경기 화성시 남양시장로 83"
+        },
+        {
+          "name": "그린로또",
+          "method": "자동",
+          "address": "강원 양양군 양양로 71"
+        },
+        {
+          "name": "행운예감.더풋볼",
+          "method": "자동",
+          "address": "충북 충주시 국원대로 5 1층"
+        }
+      ],
       "dataSource": {
         "winning": "pyony-round-page",
         "firstPrize": "pyony-round-page",
         "firstWinnerCount": "pyony-round-page",
-        "secondWinnerCount": "pyony-round-page"
+        "secondWinnerCount": "pyony-round-page",
+        "stores": "dhlottery-official-winning-store-json-api",
+        "storesVerifiedAt": "2026-12-04T04:47:20+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -55902,12 +55931,36 @@
         },
         "totalSalesAmount": null
       },
-      "stores": [],
+      "stores": [
+        {
+          "name": "행복슈퍼",
+          "method": "수동",
+          "address": "서울 성북구 동소문로 49"
+        },
+        {
+          "name": "대박복권방",
+          "method": "자동",
+          "address": "경기 파주시 문향로 39"
+        },
+        {
+          "name": "세류보석복권방",
+          "method": "수동",
+          "address": "경기 수원시 권선구 세지로 30"
+        },
+        {
+          "name": "드림",
+          "method": "수동",
+          "address": "경기 수원시 권선구 정조로613번길 2"
+        }
+      ],
       "dataSource": {
         "winning": "pyony-round-page",
         "firstPrize": "pyony-round-page",
         "firstWinnerCount": "pyony-round-page",
-        "secondWinnerCount": "pyony-round-page"
+        "secondWinnerCount": "pyony-round-page",
+        "stores": "dhlottery-official-winning-store-json-api",
+        "storesVerifiedAt": "2026-12-04T04:47:20+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
