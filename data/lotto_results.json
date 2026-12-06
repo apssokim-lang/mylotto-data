@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1225,
+    "storeBackfillCursorRound": 1223,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-06T16:01:40+09:00",
+    "lastCheckedAt": "2026-12-07T02:45:15+09:00",
     "latestOfficialRound": 1253,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1227,
-      1226
+      1225,
+      1224
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1227": "ok-official-json-api:11",
-      "1226": "ok-official-json-api:9"
+      "1225": "ok-official-json-api:12",
+      "1224": "ok-official-json-api:11"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1227,
-      1226
+      1225,
+      1224
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -3006,17 +3006,79 @@
         },
         "totalSalesAmount": 120402887000
       },
-      "stores": [],
+      "stores": [
+        {
+          "name": "무지개로또",
+          "method": "자동",
+          "address": "서울 중구 다산로33길 13 1층"
+        },
+        {
+          "name": "행운복권방",
+          "method": "자동",
+          "address": "서울 금천구 가산디지털1로 168 A동 103호"
+        },
+        {
+          "name": "한솔복권&마트",
+          "method": "자동",
+          "address": "인천 미추홀구 경인로 384 1층 1호"
+        },
+        {
+          "name": "복돼지복권방",
+          "method": "자동",
+          "address": "경기 화성시 만세구 3.1만세로 43"
+        },
+        {
+          "name": "행운의집",
+          "method": "자동",
+          "address": "경기 오산시 오산로190번길 37 1층"
+        },
+        {
+          "name": "로또명당",
+          "method": "자동",
+          "address": "경기 시흥시 신현로 21-1 101호"
+        },
+        {
+          "name": "월산리주고받는로또",
+          "method": "자동",
+          "address": "경기 남양주시 경춘로 2244 1층 CU내"
+        },
+        {
+          "name": "만복편의점",
+          "method": "자동",
+          "address": "충북 청주시 흥덕구 1순환로 595"
+        },
+        {
+          "name": "신천하명당",
+          "method": "자동",
+          "address": "충남 예산군 발연로 1 이마트 24 내"
+        },
+        {
+          "name": "복권명당",
+          "method": "자동",
+          "address": "경북 경산시 경안로 214"
+        },
+        {
+          "name": "지에스(GS25)뉴양산혜인점",
+          "method": "자동",
+          "address": "경남 양산시 웅상대로 955 GS편의점"
+        },
+        {
+          "name": "빙그레 돈벼락 맞는곳",
+          "method": "수동",
+          "address": "경남 김해시 김해대로 910 좌측 복권판매점"
+        }
+      ],
       "dataSource": {
         "winning": "dhlottery-official-internal-json",
         "prize": "dhlottery-official-internal-json",
         "totalSales": "verified-public-report",
-        "stores": "pending-auto-collection",
+        "stores": "dhlottery-official-winning-store-json-api",
         "firstPrize": "pyony-round-page",
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesStatus": "retry-next-schedule"
+        "storesVerifiedAt": "2026-12-07T02:45:14+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -3048,17 +3110,74 @@
         },
         "totalSalesAmount": 121110408000
       },
-      "stores": [],
+      "stores": [
+        {
+          "name": "가로판매점",
+          "method": "자동",
+          "address": "서울 용산구 원효로 166-1 황제노래방 입구 앞 가판"
+        },
+        {
+          "name": "토큰박스",
+          "method": "자동",
+          "address": "서울 동작구 흑석로 106-5 가판점"
+        },
+        {
+          "name": "노다지 노원역점 복권방",
+          "method": "자동",
+          "address": "서울 노원구 상계로 78"
+        },
+        {
+          "name": "마곡점빵",
+          "method": "자동",
+          "address": "서울 강서구 마곡서1로 100 603동 상가 107호"
+        },
+        {
+          "name": "복권판매점 명지국제신도시점",
+          "method": "자동",
+          "address": "부산 강서구 명지국제2로 80 비주거시설동1층 54호"
+        },
+        {
+          "name": "복권전문점",
+          "method": "자동",
+          "address": "인천 부평구 원적로 437"
+        },
+        {
+          "name": "365대박찬스",
+          "method": "자동",
+          "address": "경기 양주시 고읍남로 6-14 광사동, 제이프라자"
+        },
+        {
+          "name": "로또복권방",
+          "method": "자동",
+          "address": "경기 시흥시 은계로338번길 56 1층"
+        },
+        {
+          "name": "웅진",
+          "method": "자동",
+          "address": "경기 수원시 영통구 효원로 393 101호(매탄동, 밀래니엄프라자)"
+        },
+        {
+          "name": "미니슈퍼",
+          "method": "수동",
+          "address": "경기 고양시 덕양구 동헌로1번길 4"
+        },
+        {
+          "name": "복권나라",
+          "method": "자동",
+          "address": "경북 포항시 북구 장량로140번길 9"
+        }
+      ],
       "dataSource": {
         "winning": "dhlottery-official-internal-json",
         "prize": "dhlottery-official-internal-json",
         "totalSales": "verified-public-report",
-        "stores": "pending-auto-collection",
+        "stores": "dhlottery-official-winning-store-json-api",
         "firstPrize": "pyony-round-page",
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesStatus": "retry-next-schedule"
+        "storesVerifiedAt": "2026-12-07T02:45:15+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
