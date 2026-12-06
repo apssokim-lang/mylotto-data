@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1229,
+    "storeBackfillCursorRound": 1227,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-06T09:24:27+09:00",
+    "lastCheckedAt": "2026-12-06T09:49:54+09:00",
     "latestOfficialRound": 1253,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1231,
-      1230
+      1229,
+      1228
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1231": "ok-official-json-api:17",
-      "1230": "ok-official-json-api:16"
+      "1229": "ok-official-json-api:7",
+      "1228": "ok-official-json-api:10"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1231,
-      1230
+      1229,
+      1228
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -2664,7 +2664,7 @@
         {
           "name": "대치럭키 로또",
           "method": "수동",
-          "address": "서울 강남구 선릉로76길 38 1층 3호"
+          "address": "서울 강남구 선릉로86길 18"
         },
         {
           "name": "거액의꿈",
@@ -2674,12 +2674,7 @@
         {
           "name": "인현동지하가판",
           "method": "자동",
-          "address": "인천 중구 참외전로 132-2 동인천역 78번 출구 지하1층 가판대"
-        },
-        {
-          "name": "이마트24 순천산단점",
-          "method": "자동",
-          "address": "전남 순천시 산단1길 6"
+          "address": "인천 제물포구 참외전로 132-2 동인천역 7,8번 출구 지하1층 가판대"
         },
         {
           "name": "황금노다지",
@@ -2697,7 +2692,10 @@
         "rankTable": "pyony-round-page",
         "totalSales": "verified-public-report",
         "winning": "dhlottery-official-internal-json",
-        "verifiedAt": "2026-07-23T07:15:54+09:00"
+        "verifiedAt": "2026-07-23T07:15:54+09:00",
+        "stores": "dhlottery-official-winning-store-json-api",
+        "storesVerifiedAt": "2026-12-06T09:49:54+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -2748,7 +2746,7 @@
         {
           "name": "복돼지복권방",
           "method": "자동",
-          "address": "경기 화성시 3.1만세로 43"
+          "address": "경기 화성시 만세구 3.1만세로 43"
         },
         {
           "name": "바른",
@@ -2771,11 +2769,6 @@
           "address": "충북 청주시 청원구 율량로189번길 25"
         },
         {
-          "name": "복권나라",
-          "method": "자동",
-          "address": "전남 여수시 중앙로 62 1층"
-        },
-        {
           "name": "동네복권",
           "method": "자동",
           "address": "경북 울진군 울진중앙로 27 1층"
@@ -2790,8 +2783,10 @@
         "winning": "dhlottery-official-internal-json",
         "prize": "dhlottery-official-internal-json",
         "totalSales": "verified-public-report",
-        "stores": "verified-pyony",
-        "verifiedAt": "2026-07-23T07:15:54+09:00"
+        "stores": "dhlottery-official-winning-store-json-api",
+        "verifiedAt": "2026-07-23T07:15:54+09:00",
+        "storesVerifiedAt": "2026-12-06T09:49:54+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {

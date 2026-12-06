@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1231,
+    "storeBackfillCursorRound": 1229,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-06T07:05:59+09:00",
+    "lastCheckedAt": "2026-12-06T09:24:27+09:00",
     "latestOfficialRound": 1253,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1232,
-      583
+      1231,
+      1230
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "583": "ok-official-json-api:9",
-      "1232": "ok-official-json-api:10"
+      "1231": "ok-official-json-api:17",
+      "1230": "ok-official-json-api:16"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      583,
-      1232
+      1231,
+      1230
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -2410,7 +2410,7 @@
         {
           "name": "가로판매점",
           "method": "자동",
-          "address": "서울 관악구 과천대로 955"
+          "address": "서울 관악구 과천대로 955-3"
         },
         {
           "name": "삼정그린환경",
@@ -2450,7 +2450,7 @@
         {
           "name": "대박나라",
           "method": "반자동",
-          "address": "경기 시흥시 함송로 15 111호(정왕동화신프라자)"
+          "address": "경기 시흥시 함송로 15 111호(정왕동,화신프라자)"
         },
         {
           "name": "한아름복권방(매탄점)",
@@ -2495,8 +2495,8 @@
         "winning": "dhlottery-official-internal-json",
         "stores": "dhlottery-official-winning-store-json-api",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-23T20:55:24+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-06T09:24:26+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -2565,7 +2565,7 @@
           "address": "울산 북구 염포로 643"
         },
         {
-          "name": "럭키",
+          "name": "럭키복권",
           "method": "자동",
           "address": "경기 평택시 서동대로 1207 1층"
         },
@@ -2602,7 +2602,7 @@
         {
           "name": "리틀밥독 소이 행운복권",
           "method": "자동",
-          "address": "경북 구미시 인동35길 9 1층 리틀밥독 소이 행운복권"
+          "address": "경북 구미시 인동35길 9 1층, 리틀밥독 소이 행운복권"
         },
         {
           "name": "나누리로또",
@@ -2617,8 +2617,8 @@
         "winning": "dhlottery-official-internal-json",
         "stores": "dhlottery-official-winning-store-json-api",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-23T20:55:25+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-06T09:24:27+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
