@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1217,
+    "storeBackfillCursorRound": 1215,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-09T12:51:13+09:00",
+    "lastCheckedAt": "2026-12-10T16:47:27+09:00",
     "latestOfficialRound": 1253,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1219,
-      1218
+      1217,
+      1216
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1219": "ok-official-json-api:10",
-      "1218": "ok-official-json-api:18"
+      "1217": "ok-official-json-api:12",
+      "1216": "ok-official-json-api:11"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1219,
-      1218
+      1217,
+      1216
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -3917,22 +3917,12 @@
         {
           "name": "굿럭커피",
           "method": "자동",
-          "address": "서울 은평구 불광천길 536"
+          "address": "서울 은평구 불광천길 536 110호"
         },
         {
           "name": "24시슈퍼",
           "method": "자동",
           "address": "인천 부평구 열우물로 111-1"
-        },
-        {
-          "name": "해피+24시편의점",
-          "method": "자동",
-          "address": "광주 북구 하서로 330"
-        },
-        {
-          "name": "복권나라",
-          "method": "자동",
-          "address": "광주 북구 동문대로134번길 5"
         },
         {
           "name": "복권명당",
@@ -3947,7 +3937,7 @@
         {
           "name": "대박로또점",
           "method": "수동",
-          "address": "경기 화성시 발안로 101 108호"
+          "address": "경기 화성시 만세구 발안로 101 108호"
         },
         {
           "name": "평택포승점로또",
@@ -3989,8 +3979,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-21T20:42:20+09:00",
-        "storesParserVersion": "8.4.0-direct-selectLtWnShp-json"
+        "storesVerifiedAt": "2026-12-10T16:47:26+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -4034,19 +4024,19 @@
           "address": "인천 남동구 남동대로765번길 26"
         },
         {
-          "name": "우리들공업탑점",
+          "name": "씨스페이스우리들공업탑",
           "method": "자동",
           "address": "울산 남구 수암로 21"
         },
         {
           "name": "부자상회",
           "method": "수동",
-          "address": "경기 이천시 사동로 128 복권방"
+          "address": "경기 이천시 사동로 128 1층"
         },
         {
           "name": "서울로또",
           "method": "자동",
-          "address": "경기 의정부시 신흥로 93"
+          "address": "경기 의정부시 신흥로 93 1층"
         },
         {
           "name": "양평 대명점",
@@ -4088,8 +4078,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-21T20:43:13+09:00",
-        "storesParserVersion": "8.4.0-direct-selectLtWnShp-json"
+        "storesVerifiedAt": "2026-12-10T16:47:27+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
