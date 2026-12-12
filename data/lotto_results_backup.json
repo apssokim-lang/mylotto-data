@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1215,
+    "storeBackfillCursorRound": 1213,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-10T16:47:27+09:00",
+    "lastCheckedAt": "2026-12-11T18:20:04+09:00",
     "latestOfficialRound": 1253,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1217,
-      1216
+      1215,
+      1214
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1217": "ok-official-json-api:12",
-      "1216": "ok-official-json-api:11"
+      "1215": "ok-official-json-api:11",
+      "1214": "ok-official-json-api:8"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1217,
-      1216
+      1215,
+      1214
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -4123,24 +4123,14 @@
           "address": "부산 금정구 금강로335번길 17 복권판매점"
         },
         {
-          "name": "오천억복권방",
-          "method": "자동",
-          "address": "광주 서구 상무대로 1087"
-        },
-        {
-          "name": "차밍플라워 로또",
-          "method": "자동",
-          "address": "광주 광산구 풍영로 41 동구빌딩1층"
-        },
-        {
           "name": "세븐일레븐 울산동진점",
           "method": "자동",
-          "address": "울산 동구 동진로 4 1층 편의점"
+          "address": "울산 동구 동진로 4"
         },
         {
           "name": "동탄복권방",
           "method": "자동",
-          "address": "경기 화성시 동탄순환대로 702 성산타워 B동 101호"
+          "address": "경기 화성시 동탄구 동탄순환대로 702 성산타워 B동 101호"
         },
         {
           "name": "씨유 포천인생역전점",
@@ -4163,11 +4153,6 @@
           "address": "강원 춘천시 후석로462번길 94-1 1층"
         },
         {
-          "name": "독천 로또",
-          "method": "수동",
-          "address": "전남 영암군 영산로 27 1층"
-        },
-        {
           "name": "왕릉복권",
           "method": "자동",
           "address": "경북 고령군 왕릉로 102 1층 복권방"
@@ -4180,7 +4165,7 @@
         {
           "name": "네잎크로버복권방",
           "method": "수동",
-          "address": "제주 서귀포시 고성오조로 9"
+          "address": "제주 서귀포시 고성오조로 16"
         }
       ],
       "dataSource": {
@@ -4192,8 +4177,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-21T20:45:13+09:00",
-        "storesParserVersion": "8.4.0-direct-selectLtWnShp-json"
+        "storesVerifiedAt": "2026-12-11T18:20:03+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -4242,11 +4227,6 @@
           "address": "부산 동래구 여고로113번길 59-4"
         },
         {
-          "name": "알리바이",
-          "method": "수동",
-          "address": "광주 광산구 수등로 253 1층 알리바이"
-        },
-        {
           "name": "희망복권",
           "method": "수동",
           "address": "경기 평택시 만세로 1776 성경마트 동일건물"
@@ -4255,11 +4235,6 @@
           "name": "수원역로또맛집",
           "method": "자동",
           "address": "경기 수원시 팔달구 덕영대로 907 1층 6호(매산로1가)"
-        },
-        {
-          "name": "명품복권방",
-          "method": "자동",
-          "address": "전남 목포시 섶나루길 122 상가 123호"
         },
         {
           "name": "복권파는집",
@@ -4286,8 +4261,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-21T20:47:58+09:00",
-        "storesParserVersion": "8.4.0-direct-selectLtWnShp-json"
+        "storesVerifiedAt": "2026-12-11T18:20:04+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
