@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1203,
+    "storeBackfillCursorRound": 1201,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,23 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-13T21:59:21+09:00",
+    "lastCheckedAt": "2026-12-14T17:06:13+09:00",
     "latestOfficialRound": 1254,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1204
+      1203,
+      1202
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1205": "ok-official-json-api:10",
-      "1204": "ok-official-json-api:17"
+      "1203": "ok-official-json-api:19",
+      "1202": "ok-official-json-api:12"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1205,
-      1204
+      1203,
+      1202
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -5537,7 +5538,7 @@
         {
           "name": "일등커피로또판매점",
           "method": "자동",
-          "address": "대구 수성구 동대구로 371 1층일등커피숍내"
+          "address": "대구 수성구 동대구로 371 1층,일등커피숍내"
         },
         {
           "name": "와이에스컴퍼니",
@@ -5567,7 +5568,7 @@
         {
           "name": "행운복권방",
           "method": "자동",
-          "address": "경기 의정부시 충의로 55"
+          "address": "경기 의정부시 충의로 55 1층"
         },
         {
           "name": "일주일행복로또(파장매표소)",
@@ -5577,17 +5578,17 @@
         {
           "name": "행운모아 복권방",
           "method": "수동",
-          "address": "경기 수원시 권선구 서수원로577번길 305 제상가동 비205호(금곡동 수원모아미래도센트럴타운2단지)"
+          "address": "경기 수원시 권선구 서수원로577번길 305 제상가동 비205호(금곡동, 수원모아미래도센트럴타운2단지)"
+        },
+        {
+          "name": "동하인터내셔날",
+          "method": "수동",
+          "address": "경기 남양주시 진건오남로884번길 23 105,106호"
         },
         {
           "name": "만물전파사",
           "method": "자동",
           "address": "경기 남양주시 마석중앙로 74"
-        },
-        {
-          "name": "동하인터내셔날",
-          "method": "수동",
-          "address": "경기 남양주시 진건오남로884번길 23 105106호"
         },
         {
           "name": "영앤로또",
@@ -5607,22 +5608,17 @@
         {
           "name": "노다지복권",
           "method": "수동",
-          "address": "강원 횡성군 문정로 52"
+          "address": "강원 횡성군 문정로 52 1층"
         },
         {
           "name": "진평양행",
           "method": "자동",
-          "address": "강원 강릉시 임영로 107"
+          "address": "강원 강릉시 임영로 107 1층"
         },
         {
           "name": "행복한복권방",
           "method": "자동",
           "address": "전북 전주시 덕진구 혁신로 465"
-        },
-        {
-          "name": "황금알복권",
-          "method": "수동",
-          "address": "전남 광양시 광포로 39 1층 (광영동)"
         },
         {
           "name": "행복로또방",
@@ -5639,8 +5635,8 @@
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-07-26T00:44:23+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-14T17:06:13+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -5686,7 +5682,7 @@
         {
           "name": "사당",
           "method": "수동",
-          "address": "서울 관악구 과천대로 953"
+          "address": "서울 관악구 과천대로 953 1층"
         },
         {
           "name": "월드로또복권 판매점",
@@ -5724,11 +5720,6 @@
           "address": "충북 제천시 용두대로 59 1층"
         },
         {
-          "name": "땅끝 로또",
-          "method": "수동",
-          "address": "전남 해남군 산정1길 111 세븐일레븐"
-        },
-        {
           "name": "KOREA마트",
           "method": "자동",
           "address": "경북 구미시 임은길 64"
@@ -5747,8 +5738,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-26T00:44:24+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-14T17:06:13+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
