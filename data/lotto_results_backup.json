@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1201,
+    "storeBackfillCursorRound": 1199,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-14T17:06:13+09:00",
+    "lastCheckedAt": "2026-12-15T23:16:42+09:00",
     "latestOfficialRound": 1254,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1203,
-      1202
+      1201,
+      1200
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1203": "ok-official-json-api:19",
-      "1202": "ok-official-json-api:12"
+      "1201": "ok-official-json-api:15",
+      "1200": "ok-official-json-api:10"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1203,
-      1202
+      1201,
+      1200
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -5775,7 +5775,7 @@
         {
           "name": "신가로판매점",
           "method": "자동",
-          "address": "서울 중구 세종대로 26"
+          "address": "서울 중구 세종대로 24-2 가판"
         },
         {
           "name": "신일",
@@ -5791,11 +5791,6 @@
           "name": "백금당",
           "method": "자동",
           "address": "부산 중구 중구로29번길 26"
-        },
-        {
-          "name": "천하명당복권방",
-          "method": "자동",
-          "address": "광주 서구 풍암순환로 5 대주파크빌아파트상가1층102호"
         },
         {
           "name": "세종로또방",
@@ -5823,16 +5818,6 @@
           "address": "전북 전주시 완산구 모악로 4729"
         },
         {
-          "name": "대불로또판매점",
-          "method": "수동",
-          "address": "전남 영암군 대불주거1로9길 3 1층 101호"
-        },
-        {
-          "name": "복권나라동성점",
-          "method": "자동",
-          "address": "전남 순천시 연향번영길 94 동성아파트 상가113호"
-        },
-        {
           "name": "로또복권",
           "method": "자동",
           "address": "대구 군위군 중앙길 32"
@@ -5843,14 +5828,14 @@
           "address": "경북 구미시 수출대로 555"
         },
         {
-          "name": "영화복권",
-          "method": "수동",
-          "address": "경남 창원시 진해구 안청남로 14"
-        },
-        {
           "name": "행운로또복권방",
           "method": "자동",
           "address": "경남 창원시 진해구 용원로 89"
+        },
+        {
+          "name": "영화복권",
+          "method": "수동",
+          "address": "경남 창원시 진해구 안청남로 14"
         },
         {
           "name": "제이에이치마켓",
@@ -5871,8 +5856,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-26T00:46:03+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-15T23:16:41+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -5913,7 +5898,7 @@
         {
           "name": "살맛나는 세상",
           "method": "자동",
-          "address": "서울 동대문구 한천로46길 56-4 GS25시 휘경주공점"
+          "address": "서울 동대문구 한천로46길 56-4"
         },
         {
           "name": "행복한복권",
@@ -5923,7 +5908,7 @@
         {
           "name": "L마트",
           "method": "자동",
-          "address": "인천 서구 승학로 528 아카데미프라자107호"
+          "address": "인천 서해구 승학로 528 아카데미프라자107호"
         },
         {
           "name": "황금돼지",
@@ -5933,7 +5918,7 @@
         {
           "name": "로또방",
           "method": "수동",
-          "address": "경기 포천시 구절초로 44"
+          "address": "경기 포천시 구절초로 43-4 1층 우측상가"
         },
         {
           "name": "바로전산",
@@ -5964,8 +5949,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-26T00:46:04+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-15T23:16:42+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
