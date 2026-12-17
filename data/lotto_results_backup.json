@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1197,
+    "storeBackfillCursorRound": 1195,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-16T17:45:15+09:00",
+    "lastCheckedAt": "2026-12-17T09:27:50+09:00",
     "latestOfficialRound": 1254,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1199,
-      1198
+      1197,
+      1196
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1199": "ok-official-json-api:14",
-      "1198": "ok-official-json-api:8"
+      "1197": "ok-official-json-api:12",
+      "1196": "ok-official-json-api:14"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1199,
-      1198
+      1197,
+      1196
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -6197,7 +6197,7 @@
         {
           "name": "하영",
           "method": "자동",
-          "address": "인천 서구 청라에메랄드로 65 아파트 상가 102호"
+          "address": "인천 서해구 청라에메랄드로 65 아파트 상가 102호"
         },
         {
           "name": "대전우표사",
@@ -6248,8 +6248,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-26T03:13:05+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-17T09:27:50+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -6295,7 +6295,7 @@
         {
           "name": "하늘복권방",
           "method": "자동",
-          "address": "부산 해운대구 해운대로 814 A동 137호(좌동 세종월드프라자)"
+          "address": "부산 해운대구 해운대로 814 A동 137호(좌동, 세종월드프라자)"
         },
         {
           "name": "뉴빅마트",
@@ -6320,7 +6320,7 @@
         {
           "name": "대박의터",
           "method": "자동",
-          "address": "강원 춘천시 영서로 1786"
+          "address": "강원 춘천시 영서로 1786 1층"
         },
         {
           "name": "쿡쿡로또명당",
@@ -6338,19 +6338,14 @@
           "address": "전북 고창군 중앙로 200"
         },
         {
-          "name": "복권세상",
+          "name": "대박드림",
           "method": "자동",
-          "address": "전남 목포시 청호로 139 1층 복권세상"
+          "address": "경북 포항시 북구 천마로72번길 7 1층,111동107호(양덕동)"
         },
         {
           "name": "성심상회",
           "method": "자동",
           "address": "경북 포항시 북구 불종로 78"
-        },
-        {
-          "name": "대박드림",
-          "method": "자동",
-          "address": "경북 포항시 북구 천마로72번길 7 1층111동107호(양덕동)"
         },
         {
           "name": "드림로또",
@@ -6366,8 +6361,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-26T03:13:06+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-17T09:27:50+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
