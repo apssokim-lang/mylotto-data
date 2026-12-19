@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1189,
+    "storeBackfillCursorRound": 1187,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,26 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-20T00:40:48+09:00",
+    "lastCheckedAt": "2026-12-20T03:58:21+09:00",
     "latestOfficialRound": 1255,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1255,
-      1191,
-      1190
+      1189,
+      1188
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1255": "ok-official-json-api:14",
-      "1191": "ok-official-json-api:13",
-      "1190": "ok-official-json-api:6"
+      "1189": "ok-official-json-api:11",
+      "1188": "ok-official-json-api:14"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1191,
-      1190
+      1189,
+      1188
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -7253,7 +7251,7 @@
         {
           "name": "중구-가로가판대-37",
           "method": "자동",
-          "address": "서울 중구 남대문로 20-2"
+          "address": "서울 중구 남대문로 20-2 가판"
         },
         {
           "name": "태양 명당 복권방",
@@ -7263,12 +7261,7 @@
         {
           "name": "행복드림 복권",
           "method": "자동",
-          "address": "인천 서구 청라라임로 85 판매시설 비동 131호 후면(청라동 청라린스트라우스)"
-        },
-        {
-          "name": "동키호테편의점",
-          "method": "자동",
-          "address": "광주 서구 풍금로38번길 23"
+          "address": "인천 서해구 청라라임로 85 판매시설 비동 131호 후면(청라동, 청라린스트라우스)"
         },
         {
           "name": "영화유통(1등복권방)",
@@ -7319,8 +7312,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-07-27T06:43:33+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-20T03:58:20+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -7386,7 +7379,7 @@
         {
           "name": "와따복권방",
           "method": "수동",
-          "address": "인천 서구 검단로 490 1층"
+          "address": "인천 검단구 검단로 490 1층"
         },
         {
           "name": "대박슈퍼",
@@ -7411,12 +7404,12 @@
         {
           "name": "행운복권방",
           "method": "수동",
-          "address": "경기 고양시 덕양구 꽃마을로 66 1층105호"
+          "address": "경기 고양시 덕양구 꽃마을로 66 104호"
         },
         {
           "name": "영일대 복권방",
           "method": "자동",
-          "address": "경북 포항시 북구 학전로 26 1층항구동"
+          "address": "경북 포항시 북구 학전로 26 항구동"
         },
         {
           "name": "동아슈퍼",
@@ -7432,8 +7425,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-07-27T06:43:34+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-20T03:58:21+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {

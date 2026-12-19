@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1187,
+    "storeBackfillCursorRound": 1185,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-20T03:58:21+09:00",
+    "lastCheckedAt": "2026-12-20T06:33:38+09:00",
     "latestOfficialRound": 1255,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1189,
-      1188
+      1187,
+      1186
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1189": "ok-official-json-api:11",
-      "1188": "ok-official-json-api:14"
+      "1187": "ok-official-json-api:8",
+      "1186": "ok-official-json-api:12"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1189,
-      1188
+      1187,
+      1186
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -7467,7 +7467,7 @@
         {
           "name": "셀피아",
           "method": "자동",
-          "address": "울산 북구 무룡로 29 울산광역시 북구 연암동 417-1 1층"
+          "address": "울산 북구 무룡로 29"
         },
         {
           "name": "코사마트역전점",
@@ -7483,11 +7483,6 @@
           "name": "1번지복권방",
           "method": "자동",
           "address": "경기 성남시 중원구 희망로 448 1층일부 (금광동)"
-        },
-        {
-          "name": "하당복권방",
-          "method": "자동",
-          "address": "전남 목포시 옥암로 46"
         },
         {
           "name": "나눔로또봉평점",
@@ -7513,8 +7508,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-07-28T07:19:35+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-20T06:33:38+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -7565,12 +7560,12 @@
         {
           "name": "네잎클로버",
           "method": "수동",
-          "address": "울산 북구 당수골6길 20 1층"
+          "address": "울산 북구 당수골6길 20"
         },
         {
           "name": "광성슈퍼",
           "method": "자동",
-          "address": "경기 이천시 단월로 33"
+          "address": "경기 이천시 단월로 33 1층"
         },
         {
           "name": "씨월드",
@@ -7591,11 +7586,6 @@
           "name": "행운복권방 보생당건강원",
           "method": "자동",
           "address": "전북 익산시 무왕로 1268"
-        },
-        {
-          "name": "일레븐마트무선점",
-          "method": "자동",
-          "address": "전남 여수시 성산로 19"
         },
         {
           "name": "행복마트",
@@ -7621,8 +7611,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-07-28T07:19:36+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-20T06:33:38+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
