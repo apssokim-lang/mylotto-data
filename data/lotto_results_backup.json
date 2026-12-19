@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1193,
+    "storeBackfillCursorRound": 1191,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-18T07:21:35+09:00",
+    "lastCheckedAt": "2026-12-19T07:16:17+09:00",
     "latestOfficialRound": 1254,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1195,
-      1194
+      1193,
+      1192
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1195": "ok-official-json-api:10",
-      "1194": "ok-official-json-api:27"
+      "1193": "ok-official-json-api:16",
+      "1192": "ok-official-json-api:25"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1195,
-      1194
+      1193,
+      1192
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -6672,14 +6672,14 @@
           "address": "서울 용산구 소월로20길 12"
         },
         {
-          "name": "행운복권",
-          "method": "수동",
-          "address": "서울 영등포구 도신로65길 2 1층(신길동)"
-        },
-        {
           "name": "지에스(GS)25 신길센트럴점",
           "method": "자동",
           "address": "서울 영등포구 도림로 308 1층"
+        },
+        {
+          "name": "행운복권",
+          "method": "수동",
+          "address": "서울 영등포구 도신로65길 2 1층(신길동)"
         },
         {
           "name": "스파",
@@ -6697,14 +6697,14 @@
           "address": "대구 중구 달구벌대로 지하 2100 메트로센터C412호"
         },
         {
-          "name": "코리아슈퍼",
+          "name": "씨스페이스 성서계대점",
           "method": "자동",
           "address": "대구 달서구 달구벌대로 1130 1층 코리아마트내"
         },
         {
           "name": "희망복권",
           "method": "자동",
-          "address": "인천 서구 가정로151번길 11 삼성홈플러스가좌점1층"
+          "address": "인천 서해구 가정로 246 111호"
         },
         {
           "name": "보경복권",
@@ -6755,8 +6755,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
-        "storesVerifiedAt": "2026-07-26T06:37:07+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-19T07:16:17+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -6825,11 +6825,6 @@
           "address": "대구 달성군 테크노상업로 108 1동 1층 114호(테크노에이스)"
         },
         {
-          "name": "광주공항로또",
-          "method": "자동",
-          "address": "광주 광산구 상무대로 411 1층"
-        },
-        {
           "name": "미보라복권방",
           "method": "수동",
           "address": "울산 중구 염포로 15"
@@ -6837,17 +6832,17 @@
         {
           "name": "로또25시",
           "method": "자동",
-          "address": "울산 남구 수암로288번길 1 1층"
-        },
-        {
-          "name": "율암25시편의점",
-          "method": "반자동",
-          "address": "경기 화성시 시청로 822"
+          "address": "울산 남구 수암로288번길 1"
         },
         {
           "name": "동탄호수복권",
           "method": "자동",
-          "address": "경기 화성시 동탄순환대로 127-5 1층 101호"
+          "address": "경기 화성시 동탄구 동탄순환대로 127-5 1층 101호"
+        },
+        {
+          "name": "율암25시편의점",
+          "method": "반자동",
+          "address": "경기 화성시 만세구 시청로 822"
         },
         {
           "name": "바른",
@@ -6867,7 +6862,7 @@
         {
           "name": "남문시장",
           "method": "자동",
-          "address": "경기 수원시 팔달구 수원천로255번길 6 89호(영동 영동시장)"
+          "address": "경기 수원시 팔달구 수원천로255번길 6 89호(영동, 영동시장)"
         },
         {
           "name": "마두5번출구가판로또",
@@ -6905,11 +6900,6 @@
           "address": "전북 정읍시 수성2로 28"
         },
         {
-          "name": "또니로또연구소 한꼴토토",
-          "method": "자동",
-          "address": "전남 순천시 장선배기1길 6-53 1층"
-        },
-        {
           "name": "씨스페이스 경주세방매점",
           "method": "자동",
           "address": "경북 경주시 산업로 4447 (용강동)"
@@ -6933,8 +6923,8 @@
         "secondWinnerCount": "pyony-round-page",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-07-26T06:37:08+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-19T07:16:17+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
