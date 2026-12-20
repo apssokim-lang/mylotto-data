@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1185,
+    "storeBackfillCursorRound": 1183,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-20T06:33:38+09:00",
+    "lastCheckedAt": "2026-12-20T06:57:13+09:00",
     "latestOfficialRound": 1255,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1187,
-      1186
+      1185,
+      1184
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1187": "ok-official-json-api:8",
-      "1186": "ok-official-json-api:12"
+      "1185": "ok-official-json-api:12",
+      "1184": "ok-official-json-api:15"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1187,
-      1186
+      1185,
+      1184
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -7663,7 +7663,7 @@
         {
           "name": "새희망복권",
           "method": "자동",
-          "address": "경기 화성시 동화새터길 98 106호"
+          "address": "경기 화성시 효행구 동화새터길 98 106호"
         },
         {
           "name": "복권나라",
@@ -7673,17 +7673,17 @@
         {
           "name": "천하명당",
           "method": "자동",
-          "address": "경기 안산시 단원구 광덕2로 193-19 113114호"
+          "address": "경기 안산시 단원구 광덕2로 193-19 113,114호"
         },
         {
           "name": "일등복권방",
           "method": "자동",
-          "address": "경기 시흥시 시청로68번길 4 1층 124호(장현동 장현1엔플러스빌)"
+          "address": "경기 시흥시 시청로68번길 4 1층 124호(장현동, 장현1엔플러스빌)"
         },
         {
           "name": "복이만석",
           "method": "자동",
-          "address": "경기 수원시 영통구 덕영대로1555번길 13 106호(영통동 세일빌딩)"
+          "address": "경기 수원시 영통구 덕영대로1555번길 13 106호(영통동, 세일빌딩)"
         },
         {
           "name": "복권천국",
@@ -7714,8 +7714,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-07-29T07:28:42+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-20T06:57:13+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -7761,7 +7761,7 @@
         {
           "name": "가로판매점",
           "method": "수동",
-          "address": "서울 금천구 시흥대로 480 가판"
+          "address": "서울 금천구 시흥대로 478-2 가판"
         },
         {
           "name": "천하명당복권방(행운을주는사람들)",
@@ -7832,8 +7832,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-07-29T07:28:42+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-20T06:57:13+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
