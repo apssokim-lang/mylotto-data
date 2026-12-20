@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1179,
+    "storeBackfillCursorRound": 1177,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-20T13:38:10+09:00",
+    "lastCheckedAt": "2026-12-20T20:54:56+09:00",
     "latestOfficialRound": 1255,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1181,
-      1180
+      1179,
+      1178
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1181": "ok-official-json-api:9",
-      "1180": "ok-official-json-api:10"
+      "1179": "ok-official-json-api:11",
+      "1178": "ok-official-json-api:11"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1181,
-      1180
+      1179,
+      1178
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -8241,12 +8241,12 @@
         {
           "name": "승보슈퍼",
           "method": "수동",
-          "address": "서울 중구 마장로9길 49-19"
+          "address": "서울 중구 마장로9길 49-19 1층"
         },
         {
           "name": "가로판매점",
           "method": "자동",
-          "address": "서울 용산구 원효로 179"
+          "address": "서울 용산구 원효로 183-1 삼천리자전거원효점 앞 가판"
         },
         {
           "name": "주황이 복권방",
@@ -8261,17 +8261,17 @@
         {
           "name": "하영",
           "method": "수동",
-          "address": "인천 서구 청라에메랄드로 65 아파트 상가 102호"
+          "address": "인천 서해구 청라에메랄드로 65 아파트 상가 102호"
         },
         {
           "name": "경춘마트",
           "method": "수동",
-          "address": "경기 남양주시 경춘로992번길 1"
+          "address": "경기 남양주시 경춘로992번길 1 1층"
         },
         {
           "name": "로또또",
           "method": "수동",
-          "address": "경기 김포시 봉수대로 1704 102호"
+          "address": "경기 김포시 봉수대로 1704 동신상가a동101호"
         },
         {
           "name": "이마트24 용두휴게소",
@@ -8282,11 +8282,6 @@
           "name": "흥건슈퍼",
           "method": "자동",
           "address": "전북 전주시 완산구 거마평로 25 흥건슈퍼"
-        },
-        {
-          "name": "로또복권",
-          "method": "자동",
-          "address": "전남 순천시 오천4길 21 111동108호"
         },
         {
           "name": "복권명당",
@@ -8307,8 +8302,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-01T07:15:35+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-20T20:54:56+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -8352,24 +8347,19 @@
           "address": "서울 금천구 금하로 686"
         },
         {
-          "name": "복권나라(매곡동)",
-          "method": "자동",
-          "address": "광주 북구 서하로 117 101호 (매곡동)"
-        },
-        {
           "name": "성호복권방",
           "method": "수동",
           "address": "대전 대덕구 신일동로 1"
         },
         {
-          "name": "세종청사로또",
+          "name": "청사로또",
           "method": "반자동",
-          "address": "세종 절재로 194 중앙타운 114호"
+          "address": "세종 절재로 194 세종중앙타운 110호"
         },
         {
           "name": "교동복권",
           "method": "자동",
-          "address": "강원 강릉시 솔올로 51 1층 4호(교동 리멕스빌딩)"
+          "address": "강원 강릉시 솔올로 51 1층 4호(교동, 리멕스빌딩)"
         },
         {
           "name": "청남로또",
@@ -8410,8 +8400,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-01T07:15:35+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-20T20:54:56+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
