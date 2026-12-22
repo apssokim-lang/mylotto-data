@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1177,
+    "storeBackfillCursorRound": 1175,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,23 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-20T20:54:56+09:00",
+    "lastCheckedAt": "2026-12-21T06:50:33+09:00",
     "latestOfficialRound": 1255,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1179,
-      1178
+      1176
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1179": "ok-official-json-api:11",
-      "1178": "ok-official-json-api:11"
+      "1177": "ok-official-json-api:6",
+      "1176": "ok-official-json-api:9"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1179,
-      1178
+      1177,
+      1176
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -8473,8 +8472,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-01T22:18:43+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-21T06:50:33+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -8520,7 +8519,7 @@
         {
           "name": "마치복권",
           "method": "자동",
-          "address": "대전 서구 구봉로 125"
+          "address": "대전 서구 구봉로 125 B 101호"
         },
         {
           "name": "복권세상",
@@ -8561,8 +8560,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-01T22:18:43+09:00",
-        "storesParserVersion": "8.5.0-direct-api-full-history-backfill"
+        "storesVerifiedAt": "2026-12-21T06:50:33+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {

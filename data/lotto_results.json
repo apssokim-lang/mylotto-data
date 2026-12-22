@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1175,
+    "storeBackfillCursorRound": 1173,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,23 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-21T06:50:33+09:00",
+    "lastCheckedAt": "2026-12-22T09:55:39+09:00",
     "latestOfficialRound": 1255,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1176
+      1175,
+      1174
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1177": "ok-official-json-api:6",
-      "1176": "ok-official-json-api:9"
+      "1175": "ok-official-json-api:17",
+      "1174": "ok-official-json-api:12"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1177,
-      1176
+      1175,
+      1174
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -8602,7 +8603,7 @@
         {
           "name": "복권방",
           "method": "자동",
-          "address": "서울 광진구 자양로18길 34"
+          "address": "서울 광진구 자양로18길 34 1층"
         },
         {
           "name": "행복한 꿈 이야기",
@@ -8622,7 +8623,7 @@
         {
           "name": "강서복권방",
           "method": "자동",
-          "address": "부산 사하구 대티로 80"
+          "address": "부산 사하구 대티로 80 1층"
         },
         {
           "name": "대구연쇄점",
@@ -8632,7 +8633,7 @@
         {
           "name": "라이프복권",
           "method": "수동",
-          "address": "부산 동구 고관로 106 1층 137~139호"
+          "address": "부산 동구 고관로 106 수정상가아파트 76호"
         },
         {
           "name": "GS로또(남대구IC점)",
@@ -8640,14 +8641,9 @@
           "address": "대구 달서구 성서공단로 346 1층 GS편의점"
         },
         {
-          "name": "해피+24시편의점",
-          "method": "자동",
-          "address": "광주 북구 하서로 330"
-        },
-        {
           "name": "보람복권방",
           "method": "수동",
-          "address": "울산 남구 화합로194번길 18-1 1층"
+          "address": "울산 남구 화합로194번길 18-1"
         },
         {
           "name": "코사마트",
@@ -8657,7 +8653,7 @@
         {
           "name": "럭키복권점",
           "method": "자동",
-          "address": "강원 강릉시 강릉대로 305"
+          "address": "강원 강릉시 강릉대로 305 1층"
         },
         {
           "name": "오사랑복권",
@@ -8680,16 +8676,6 @@
           "address": "충남 계룡시 엄사중앙로 93"
         },
         {
-          "name": "복권나라",
-          "method": "자동",
-          "address": "전남 여수시 중앙로 62 1층"
-        },
-        {
-          "name": "굿모닝",
-          "method": "수동",
-          "address": "전남 순천시 중앙로 220 굿모닝"
-        },
-        {
           "name": "천하명당복권판매점",
           "method": "자동",
           "address": "제주 제주시 서해안로 510"
@@ -8703,8 +8689,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-01T22:49:17+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-22T09:55:39+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -8783,14 +8769,9 @@
           "address": "충남 천안시 동남구 개목8길 5 102호(파리스뷰티 내)"
         },
         {
-          "name": "대광복권방",
-          "method": "수동",
-          "address": "전남 화순군 칠충로 55 대광그린상가동 1층109호"
-        },
-        {
           "name": "CU노서점",
           "method": "자동",
-          "address": "경북 경주시 금성로259번길 38 1층 CU 노서점 내"
+          "address": "경북 경주시 금성로259번길 38 CU경주노서점 내"
         },
         {
           "name": "창신할인마트",
@@ -8811,8 +8792,8 @@
         "prize": "dhlottery-official-internal-json",
         "verifiedAt": "2026-07-23T07:15:54+09:00",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-01T22:49:18+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-22T09:55:39+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
