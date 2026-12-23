@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1173,
+    "storeBackfillCursorRound": 1171,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,23 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-22T09:55:39+09:00",
+    "lastCheckedAt": "2026-12-23T08:25:51+09:00",
     "latestOfficialRound": 1255,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1175,
-      1174
+      1173
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1175": "ok-official-json-api:17",
-      "1174": "ok-official-json-api:12"
+      "1173": "ok-official-json-api:17",
+      "1172": "ok-official-json-api:13"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1175,
-      1174
+      1173,
+      1172
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -8857,9 +8856,9 @@
           "address": "대구 달서구 월배로 32-1 1층 복권방"
         },
         {
-          "name": "다올공인중개사사무소",
+          "name": "다올복권판매점",
           "method": "수동",
-          "address": "인천 서구 승학로512번길 26-1 1호실"
+          "address": "인천 서해구 승학로512번길 26-1 1호실"
         },
         {
           "name": "로또복권",
@@ -8897,14 +8896,9 @@
           "address": "충남 천안시 동남구 복구정3길 1"
         },
         {
-          "name": "내가마트",
-          "method": "수동",
-          "address": "전남 순천시 삼산로 98"
-        },
-        {
           "name": "대동도기상사",
           "method": "자동",
-          "address": "경북 영천시 금완로 30"
+          "address": "경북 영천시 금완로 30 복권방"
         },
         {
           "name": "행운로또",
@@ -8918,8 +8912,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-01T22:52:29+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-23T08:25:50+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -9019,8 +9013,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-01T22:52:29+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-23T08:25:51+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
