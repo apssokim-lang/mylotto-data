@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1165,
+    "storeBackfillCursorRound": 1163,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,33 +39,135 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-26T08:07:07+09:00",
-    "latestOfficialRound": 1255,
+    "lastCheckedAt": "2026-12-27T01:46:05+09:00",
+    "latestOfficialRound": 1256,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1167,
-      1166
+      1256,
+      1165,
+      1164
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1167": "ok-official-json-api:9",
-      "1166": "ok-official-json-api:10"
+      "1256": "ok-official-json-api:12",
+      "1165": "ok-official-json-api:11",
+      "1164": "ok-official-json-api:12"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1167,
-      1166
+      1165,
+      1164
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
     "storeBackfillMinimumRound": 1,
     "storeBackfillMode": "full-history-cursor"
   },
-  "latestRound": 1255,
+  "latestRound": 1256,
   "updatedAt": "2026-07-20T19:29:18+09:00",
   "results": [
+    {
+      "round": 1256,
+      "stores": [
+        {
+          "name": "G마트",
+          "method": "반자동",
+          "address": "서울 영등포구 디지털로 387"
+        },
+        {
+          "name": "복권판매점(복권 휴게소)",
+          "method": "자동",
+          "address": "서울 성동구 마장로 310 1층 복권방"
+        },
+        {
+          "name": "원바이원",
+          "method": "자동",
+          "address": "부산 중구 흑교로 18"
+        },
+        {
+          "name": "제일슈퍼",
+          "method": "자동",
+          "address": "인천 연수구 앵고개로 242 제일상가112호"
+        },
+        {
+          "name": "돈돈복권방",
+          "method": "자동",
+          "address": "대전 서구 계룡로 560"
+        },
+        {
+          "name": "베스토아(용전2호)",
+          "method": "자동",
+          "address": "대전 동구 동서대로 1689 복합터미널서관 1층 59호"
+        },
+        {
+          "name": "올인 (all in)",
+          "method": "자동",
+          "address": "경기 화성시 만세구 3.1만세로 1147"
+        },
+        {
+          "name": "복권명당샘골점",
+          "method": "자동",
+          "address": "경기 안산시 상록구 본오로 20 102호"
+        },
+        {
+          "name": "수원역로또맛집",
+          "method": "자동",
+          "address": "경기 수원시 팔달구 덕영대로 907 1층 6호(매산로1가)"
+        },
+        {
+          "name": "어쩌면 오늘",
+          "method": "자동",
+          "address": "경기 수원시 팔달구 경수대로507번길 19 102호(인계동, 빌딩폴스)"
+        },
+        {
+          "name": "행복한사람들 (흥부네)",
+          "method": "자동",
+          "address": "경기 광주시 경충대로 1014"
+        },
+        {
+          "name": "로또 복권방",
+          "method": "자동",
+          "address": "경남 창녕군 남지중앙로 42"
+        }
+      ],
+      "winning": {
+        "numbers": [
+          9,
+          10,
+          15,
+          21,
+          23,
+          40
+        ],
+        "bonus": 28
+      },
+      "prize": {
+        "first": {
+          "perGameAmount": 2011547200,
+          "winnerCount": 15
+        },
+        "second": {
+          "perGameAmount": 66169316,
+          "winnerCount": 76
+        },
+        "third": {
+          "perGameAmount": 1687540,
+          "winnerCount": 2980
+        },
+        "totalSalesAmount": 123779558000
+      },
+      "dataSource": {
+        "winning": "dhlottery-official-internal-json",
+        "prize": "dhlottery-official-internal-json",
+        "verifiedAt": "2026-12-27T01:46:03+09:00",
+        "stores": "dhlottery-official-winning-store-json-api",
+        "storesVerifiedAt": "2026-12-27T01:46:04+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
+      },
+      "date": "2026-12-26"
+    },
     {
       "round": 1255,
       "stores": [
@@ -9632,12 +9734,7 @@
         {
           "name": "행복을향해쏴라",
           "method": "수동",
-          "address": "서울 노원구 동일로197길 21 1층 104호(공릉동우성빌딩)"
-        },
-        {
-          "name": "전대복권판매점",
-          "method": "자동",
-          "address": "광주 북구 서양로 28 102호"
+          "address": "서울 노원구 동일로197길 21 1층 104호(공릉동,우성빌딩)"
         },
         {
           "name": "대전우표사",
@@ -9680,14 +9777,9 @@
           "address": "전북 군산시 궁포1로 42 씨유 군산디오션점 내"
         },
         {
-          "name": "한방로또",
-          "method": "수동",
-          "address": "전남 순천시 남산로 154-1 1층101호"
-        },
-        {
           "name": "지에스GS오천두배점",
           "method": "자동",
-          "address": "경북 포항시 남구 원동로 98 1층좌측첫번째상가GS25오천두배점"
+          "address": "경북 포항시 남구 원동로 98 1층,좌측첫번째상가,GS25오천두배점"
         },
         {
           "name": "탐나네",
@@ -9701,8 +9793,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-02T06:38:07+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T01:46:05+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -9758,12 +9850,7 @@
         {
           "name": "제일복권",
           "method": "수동",
-          "address": "인천 서구 율도로 45"
-        },
-        {
-          "name": "알리바이",
-          "method": "자동",
-          "address": "광주 광산구 수등로 253 1층 알리바이"
+          "address": "인천 서해구 율도로 45"
         },
         {
           "name": "복권판매점(행복드림)",
@@ -9778,7 +9865,7 @@
         {
           "name": "행복한사람들 (흥부네)",
           "method": "자동",
-          "address": "경기 광주시 경충대로 763"
+          "address": "경기 광주시 경충대로 1014"
         },
         {
           "name": "황금복권방",
@@ -9793,7 +9880,7 @@
         {
           "name": "경이네복권마트",
           "method": "자동",
-          "address": "경북 포항시 북구 장량중앙로 81 431동117호삼구트리니엔4차상가"
+          "address": "경북 포항시 북구 장량중앙로 81 431동117호,삼구트리니엔4차상가"
         }
       ],
       "dataSource": {
@@ -9802,8 +9889,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-02T06:38:08+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T01:46:05+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
