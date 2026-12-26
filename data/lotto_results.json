@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1163,
+    "storeBackfillCursorRound": 1161,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,26 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-27T01:46:05+09:00",
+    "lastCheckedAt": "2026-12-27T04:14:12+09:00",
     "latestOfficialRound": 1256,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1256,
-      1165,
-      1164
+      1163,
+      1162
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1256": "ok-official-json-api:12",
-      "1165": "ok-official-json-api:11",
-      "1164": "ok-official-json-api:12"
+      "1163": "ok-official-json-api:14",
+      "1162": "ok-official-json-api:35"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1165,
-      1164
+      1163,
+      1162
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -9926,7 +9924,7 @@
         {
           "name": "복권나라",
           "method": "자동",
-          "address": "서울 관악구 남부순환로 1739-9"
+          "address": "서울 관악구 남부순환로 1739-9 1층"
         },
         {
           "name": "금용",
@@ -9995,8 +9993,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-02T19:10:46+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T04:14:12+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -10040,14 +10038,14 @@
           "address": "서울 동대문구 장한로31길 10"
         },
         {
-          "name": "소망복권",
-          "method": "자동",
-          "address": "서울 구로구 경인로35길 83 1층 101호(고척동)"
-        },
-        {
           "name": "다모아복권",
           "method": "자동",
           "address": "서울 구로구 경인로19길 4"
+        },
+        {
+          "name": "소망복권",
+          "method": "자동",
+          "address": "서울 구로구 경인로35길 83 1층 101호(고척동)"
         },
         {
           "name": "대교복권판매점",
@@ -10075,14 +10073,14 @@
           "address": "대구 달서구 조암남로16길 19 1동 1층 118호"
         },
         {
-          "name": "행운 마트",
-          "method": "수동",
-          "address": "인천 남동구 만수로 65"
-        },
-        {
           "name": "로또 명당",
           "method": "수동",
           "address": "인천 남동구 구월남로 271 102호"
+        },
+        {
+          "name": "행운 마트",
+          "method": "수동",
+          "address": "인천 남동구 만수로 65"
         },
         {
           "name": "루루사진관",
@@ -10102,7 +10100,7 @@
         {
           "name": "신리천왕대박복권",
           "method": "반자동",
-          "address": "경기 화성시 왕배산2길 11-1 102호"
+          "address": "경기 화성시 동탄구 왕배산2길 11-1 102호"
         },
         {
           "name": "성강동인",
@@ -10115,14 +10113,14 @@
           "address": "경기 파주시 새꽃로 227 7호"
         },
         {
-          "name": "좋은터",
-          "method": "수동",
-          "address": "경기 의정부시 동일로454번길 19 1층(신곡동)"
-        },
-        {
           "name": "강남슈퍼",
           "method": "수동",
           "address": "경기 의정부시 의정로 193"
+        },
+        {
+          "name": "좋은터",
+          "method": "수동",
+          "address": "경기 의정부시 동일로454번길 19 1층(신곡동)"
         },
         {
           "name": "로또판매선부점",
@@ -10135,7 +10133,7 @@
           "address": "경기 부천시 송내대로 37 104호"
         },
         {
-          "name": "예스복권방",
+          "name": "예스마트",
           "method": "수동",
           "address": "경기 남양주시 별내중앙로 56 메인프라자 1층 105호"
         },
@@ -10147,7 +10145,7 @@
         {
           "name": "행복한사람들 (흥부네)",
           "method": "수동",
-          "address": "경기 광주시 경충대로 763"
+          "address": "경기 광주시 경충대로 1014"
         },
         {
           "name": "대복로또",
@@ -10180,19 +10178,14 @@
           "address": "충남 천안시 서북구 성환2로 108"
         },
         {
-          "name": "이마트24아산도고명당점",
+          "name": "아산도고명당점",
           "method": "자동",
-          "address": "충남 아산시 온천대로 104"
+          "address": "충남 아산시 온천대로 104 1층 103호"
         },
         {
           "name": "찬누리",
           "method": "자동",
           "address": "충남 부여군 사비로 61"
-        },
-        {
-          "name": "로또편의점",
-          "method": "수동",
-          "address": "전남 강진군 보은로 115"
         },
         {
           "name": "레인보우",
@@ -10202,7 +10195,7 @@
         {
           "name": "네잎크로버복권방",
           "method": "자동",
-          "address": "제주 서귀포시 고성오조로 9"
+          "address": "제주 서귀포시 고성오조로 16"
         }
       ],
       "dataSource": {
@@ -10211,8 +10204,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-02T19:10:47+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T04:14:12+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
