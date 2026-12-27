@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1157,
+    "storeBackfillCursorRound": 1155,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-27T07:39:30+09:00",
+    "lastCheckedAt": "2026-12-27T11:21:48+09:00",
     "latestOfficialRound": 1256,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1159,
-      1158
+      1157,
+      1156
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1159": "ok-official-json-api:19",
-      "1158": "ok-official-json-api:16"
+      "1157": "ok-official-json-api:11",
+      "1156": "ok-official-json-api:15"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1159,
-      1158
+      1157,
+      1156
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -10685,12 +10685,12 @@
         {
           "name": "NBA(엔비에이)",
           "method": "자동",
-          "address": "인천 중구 신도시남로142번길 6 1동 1층 128호"
+          "address": "인천 영종구 신도시남로142번길 6 1동 1층 128호"
         },
         {
           "name": "당하복권명당",
           "method": "자동",
-          "address": "인천 서구 서곶로 788"
+          "address": "인천 검단구 서곶로 788"
         },
         {
           "name": "돈돈복권방",
@@ -10708,29 +10708,24 @@
           "address": "경기 안산시 단원구 선부로 258 102호"
         },
         {
+          "name": "팬시코아",
+          "method": "수동",
+          "address": "경기 남양주시 퇴계원로 48"
+        },
+        {
           "name": "명당복권방",
           "method": "수동",
           "address": "경기 남양주시 창현로 7"
         },
         {
-          "name": "팬시코아",
-          "method": "수동",
-          "address": "경기 남양주시 퇴계원로 46-1"
-        },
-        {
-          "name": "행운 복권",
+          "name": "행운복권",
           "method": "반자동",
-          "address": "강원 동해시 임항로 55 상가동 202-5 가나호(부곡동삼정2차아파트)"
+          "address": "강원 동해시 임항로 55 상가동 202-5 가,나호(부곡동,삼정2차아파트)"
         },
         {
           "name": "돈방석",
           "method": "자동",
           "address": "전북 전주시 완산구 서신로 35"
-        },
-        {
-          "name": "중앙복권",
-          "method": "자동",
-          "address": "전남 신안군 구영2길 74 1층"
         },
         {
           "name": "제일복권",
@@ -10744,8 +10739,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-05T07:35:21+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T11:21:47+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -10786,10 +10781,10 @@
         {
           "name": "행운의집",
           "method": "자동",
-          "address": "서울 강동구 구천면로 220"
+          "address": "서울 강동구 구천면로 222"
         },
         {
-          "name": "중앙동역 나들가게24",
+          "name": "나들가게24(황금어장)",
           "method": "수동",
           "address": "부산 중구 중앙대로 96 흥우빌딩1층 나들가게편의점"
         },
@@ -10834,24 +10829,14 @@
           "address": "충남 아산시 서해로 519-2"
         },
         {
-          "name": "터미널",
-          "method": "자동",
-          "address": "전남 진도군 남문길 5 진도공용버스터미널"
-        },
-        {
-          "name": "행운복권",
-          "method": "자동",
-          "address": "전남 무안군 영산로 1693 1층"
-        },
-        {
           "name": "칠복복권방",
           "method": "반자동",
-          "address": "경북 경주시 입실로 68 1층"
+          "address": "경북 경주시 입실로 68"
         },
         {
           "name": "이마트24 마산만복점",
           "method": "자동",
-          "address": "경남 창원시 마산회원구 합성옛길 152"
+          "address": "경남 창원시 마산회원구 합성옛길 152 1층 이마트24 편의점내"
         },
         {
           "name": "수경볼트로또",
@@ -10865,8 +10850,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-05T07:35:21+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T11:21:48+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
