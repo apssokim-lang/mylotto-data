@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1153,
+    "storeBackfillCursorRound": 1151,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,23 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-27T14:20:09+09:00",
+    "lastCheckedAt": "2026-12-27T21:58:02+09:00",
     "latestOfficialRound": 1256,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1154
+      1153,
+      1152
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1155": "ok-official-json-api:7",
-      "1154": "ok-official-json-api:15"
+      "1153": "ok-official-json-api:14",
+      "1152": "ok-official-json-api:28"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1155,
-      1154
+      1153,
+      1152
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -11088,7 +11089,7 @@
         {
           "name": "복권",
           "method": "자동",
-          "address": "경기 의정부시 태평로 75"
+          "address": "경기 의정부시 태평로 75 1층"
         },
         {
           "name": "세븐일레븐 홍익점",
@@ -11096,14 +11097,14 @@
           "address": "경기 안성시 종합운동장로 161"
         },
         {
-          "name": "드림메드",
-          "method": "자동",
-          "address": "경기 안산시 상록구 월피로 56 101호"
-        },
-        {
           "name": "나눔로또한대점",
           "method": "자동",
           "address": "경기 안산시 상록구 중보로 57 한양대프라자106호"
+        },
+        {
+          "name": "드림메드",
+          "method": "자동",
+          "address": "경기 안산시 상록구 월피로 56 101호"
         },
         {
           "name": "까치복권방",
@@ -11119,11 +11120,6 @@
           "name": "한국슈퍼",
           "method": "수동",
           "address": "경기 부천시 원종로35번길 24 한울빌리지 상가101호"
-        },
-        {
-          "name": "복권세상",
-          "method": "자동",
-          "address": "전남 목포시 청호로 139 1층 복권세상"
         },
         {
           "name": "왕대박복권방",
@@ -11142,8 +11138,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-07T13:14:41+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T21:58:01+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -11172,14 +11168,14 @@
       },
       "stores": [
         {
-          "name": "대박 동행로또복권",
+          "name": "대박로또점",
           "method": "자동",
           "address": "서울 중구 청계천로 246 평화시장1층 84호"
         },
         {
           "name": "해바라기 복권방",
           "method": "수동",
-          "address": "서울 영등포구 대림로 170 101호"
+          "address": "서울 영등포구 대림로 170 1층"
         },
         {
           "name": "로또복권판매점",
@@ -11194,7 +11190,7 @@
         {
           "name": "로또복권",
           "method": "수동",
-          "address": "서울 관악구 장군봉1길 29"
+          "address": "서울 관악구 남부순환로 1728 1층(재가 복지센터)"
         },
         {
           "name": "플러스복권",
@@ -11214,20 +11210,20 @@
         {
           "name": "NBA(엔비에이)",
           "method": "자동",
-          "address": "인천 중구 신도시남로142번길 6 1동 1층 128호"
+          "address": "인천 영종구 신도시남로142번길 6 1동 1층 128호"
         },
         {
           "name": "하영",
           "method": "자동",
-          "address": "인천 서구 청라에메랄드로 65 아파트 상가 102호"
+          "address": "인천 서해구 청라에메랄드로 65 아파트 상가 102호"
         },
         {
           "name": "옥교대박점",
           "method": "반자동",
-          "address": "울산 중구 옥교3길 94 (학산동)"
+          "address": "울산 중구 옥교3길 94"
         },
         {
-          "name": "로또복권",
+          "name": "로또명당서부역점",
           "method": "수동",
           "address": "경기 평택시 원평로 55"
         },
@@ -11259,7 +11255,7 @@
         {
           "name": "전인정보통신",
           "method": "수동",
-          "address": "경기 남양주시 진건오남로 658 외1필지1층101"
+          "address": "경기 남양주시 진건오남로 658 1층"
         },
         {
           "name": "훼밀리슈퍼",
@@ -11284,22 +11280,12 @@
         {
           "name": "전국구로또복권방",
           "method": "수동",
-          "address": "전북 전주시 완산구 장승배기로 397"
+          "address": "전북 전주시 완산구 장승배기로 397 1층"
         },
         {
           "name": "또또복권방",
           "method": "수동",
           "address": "전북 익산시 고봉로32길 3"
-        },
-        {
-          "name": "큐마트학동점복권",
-          "method": "수동",
-          "address": "전남 여수시 학동서5길 2 큐마트내"
-        },
-        {
-          "name": "복권나라",
-          "method": "수동",
-          "address": "전남 목포시 당가두로14번길 47-1 103호 복권나라"
         },
         {
           "name": "아포로또중앙점",
@@ -11328,8 +11314,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-07T13:14:41+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T21:58:02+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {

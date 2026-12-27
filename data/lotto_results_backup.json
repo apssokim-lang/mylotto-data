@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1155,
+    "storeBackfillCursorRound": 1153,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,23 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-27T11:21:48+09:00",
+    "lastCheckedAt": "2026-12-27T14:20:09+09:00",
     "latestOfficialRound": 1256,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1157,
-      1156
+      1154
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1157": "ok-official-json-api:11",
-      "1156": "ok-official-json-api:15"
+      "1155": "ok-official-json-api:7",
+      "1154": "ok-official-json-api:15"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1157,
-      1156
+      1155,
+      1154
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -10921,8 +10920,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-06T07:33:36+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T14:20:09+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -10973,12 +10972,12 @@
         {
           "name": "대박로또",
           "method": "자동",
-          "address": "부산 북구 낙동대로1780번길 78"
+          "address": "부산 북구 만덕대로27번길 2 부국상가2호(꼬마김밥 중고폰사이)"
         },
         {
           "name": "삼산현대로또",
           "method": "자동",
-          "address": "울산 남구 월평로 225 1층"
+          "address": "울산 남구 월평로 225 SE삼산현대점 내"
         },
         {
           "name": "세종로또방",
@@ -10998,7 +10997,7 @@
         {
           "name": "황금당",
           "method": "자동",
-          "address": "경기 부천시 원종로 37"
+          "address": "경기 부천시 오정구 소사로 759"
         },
         {
           "name": "패밀리복권방",
@@ -11008,7 +11007,7 @@
         {
           "name": "드림오피스문구",
           "method": "자동",
-          "address": "강원 춘천시 퇴계로 213"
+          "address": "강원 춘천시 퇴계로 213 드림오피스 문구사"
         },
         {
           "name": "로또 복권방",
@@ -11032,8 +11031,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-06T07:33:36+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T14:20:09+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
