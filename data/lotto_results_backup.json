@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1159,
+    "storeBackfillCursorRound": 1157,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-27T07:14:04+09:00",
+    "lastCheckedAt": "2026-12-27T07:39:30+09:00",
     "latestOfficialRound": 1256,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1161,
-      1160
+      1159,
+      1158
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1161": "ok-official-json-api:15",
-      "1160": "ok-official-json-api:10"
+      "1159": "ok-official-json-api:19",
+      "1158": "ok-official-json-api:16"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1161,
-      1160
+      1159,
+      1158
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -10448,7 +10448,7 @@
         {
           "name": "그랜드마트앞가판점",
           "method": "자동",
-          "address": "서울 마포구 신촌로 94"
+          "address": "서울 마포구 신촌로 96-1 신촌 전철역 7번출구앞 가판점"
         },
         {
           "name": "서울복권명당",
@@ -10491,9 +10491,9 @@
           "address": "경기 안산시 단원구 원선1로 38 101호"
         },
         {
-          "name": "홈플러스선부점로또판매",
+          "name": "상미로또",
           "method": "자동",
-          "address": "경기 안산시 단원구 삼일로 316"
+          "address": "경기 안산시 단원구 삼일로 310 1층 155호 (서울프라자)"
         },
         {
           "name": "두근두근로또복권",
@@ -10532,8 +10532,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-04T07:18:44+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T07:39:29+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -10574,7 +10574,7 @@
         {
           "name": "한경종합광고",
           "method": "반자동",
-          "address": "서울 송파구 백제고분로 198"
+          "address": "서울 송파구 백제고분로 202 제1층 104호"
         },
         {
           "name": "데이앤나잇",
@@ -10597,11 +10597,6 @@
           "address": "인천 서구 길주로 106 1층 (석남동)"
         },
         {
-          "name": "대박복권방",
-          "method": "반자동",
-          "address": "광주 동구 남문로 561 대박복권방"
-        },
-        {
           "name": "온천로또방",
           "method": "자동",
           "address": "대전 유성구 계룡로 92 1층 101-3호"
@@ -10619,7 +10614,7 @@
         {
           "name": "설악복권방",
           "method": "수동",
-          "address": "경기 가평군 신천중앙로 80 1층 복권방"
+          "address": "경기 가평군 신천중앙로 22 1층"
         },
         {
           "name": "드림복권방",
@@ -10627,9 +10622,9 @@
           "address": "충북 청주시 흥덕구 내수동로42번길 4"
         },
         {
-          "name": "안면대박복권방",
+          "name": "일등대박복권방",
           "method": "자동",
-          "address": "충남 태안군 안면대로 2649 2동 2호"
+          "address": "충남 태안군 원이로 105 1층"
         },
         {
           "name": "로또로복권",
@@ -10637,19 +10632,9 @@
           "address": "전북 전주시 완산구 모악로 4729"
         },
         {
-          "name": "대광복권방",
-          "method": "자동",
-          "address": "전남 화순군 칠충로 55 대광그린상가동 1층109호"
-        },
-        {
-          "name": "나눔로또편의점",
-          "method": "자동",
-          "address": "전남 광양시 공영로 90"
-        },
-        {
           "name": "비산강변파라디아복권",
           "method": "수동",
-          "address": "경북 구미시 신비로 95 A동103호(공단동강변파리디아)"
+          "address": "경북 구미시 신비로 95 A동103호(공단동,강변파리디아)"
         },
         {
           "name": "탑로또",
@@ -10663,8 +10648,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-04T07:18:44+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-27T07:39:30+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
