@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1147,
+    "storeBackfillCursorRound": 1145,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-29T11:01:31+09:00",
+    "lastCheckedAt": "2026-12-30T08:50:36+09:00",
     "latestOfficialRound": 1256,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1149,
-      1148
+      1147,
+      1146
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1149": "ok-official-json-api:12",
-      "1148": "ok-official-json-api:13"
+      "1147": "ok-official-json-api:7",
+      "1146": "ok-official-json-api:8"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1149,
-      1148
+      1147,
+      1146
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -11755,7 +11755,7 @@
         {
           "name": "가로판매점",
           "method": "자동",
-          "address": "서울 관악구 과천대로 955"
+          "address": "서울 관악구 과천대로 955-3"
         },
         {
           "name": "부일카서비스",
@@ -11763,19 +11763,14 @@
           "address": "부산 동구 자성로133번길 35"
         },
         {
-          "name": "현대설비 / 영종하늘 로또",
+          "name": "현대설비",
           "method": "자동",
-          "address": "인천 중구 하늘달빛로 70 114호"
+          "address": "인천 영종구 하늘달빛로 70 114호"
         },
         {
           "name": "대동슈퍼",
           "method": "자동",
           "address": "인천 남동구 만수로 81"
-        },
-        {
-          "name": "오천억복권방",
-          "method": "자동",
-          "address": "광주 서구 상무대로 1087"
         },
         {
           "name": "도일복권방",
@@ -11794,8 +11789,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-08T23:08:33+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-30T08:50:36+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -11839,11 +11834,6 @@
           "address": "서울 구로구 오리로 1097-7 (천왕동)"
         },
         {
-          "name": "새상무복권",
-          "method": "자동",
-          "address": "광주 서구 치평로 30 수암빌딩 1층 102호"
-        },
-        {
           "name": "안성휴게소 복권판매점(부산방향)",
           "method": "자동",
           "address": "경기 안성시 경부고속도로 365 안성휴게소 하행선 내"
@@ -11857,16 +11847,6 @@
           "name": "행운복권방",
           "method": "반자동",
           "address": "충남 천안시 서북구 불당대로 269 1층 121호"
-        },
-        {
-          "name": "영광믿음복권",
-          "method": "자동",
-          "address": "전남 영광군 신남로 169 1층 101호"
-        },
-        {
-          "name": "명품복권방",
-          "method": "자동",
-          "address": "전남 목포시 섶나루길 122 상가 123호"
         },
         {
           "name": "북마산복권전문점",
@@ -11885,8 +11865,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-08T23:08:33+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-30T08:50:36+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
