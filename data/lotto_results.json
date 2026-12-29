@@ -29,7 +29,7 @@
     "coreBackfillBatchSize": 30,
     "coreBackfillCursorRound": 582,
     "storeBackfillBatchSize": 5,
-    "storeBackfillCursorRound": 1149,
+    "storeBackfillCursorRound": 1147,
     "completedCoreRoundCount": 18,
     "incompleteCoreRoundCount": 1215,
     "completedStoreRoundCount": 7,
@@ -39,24 +39,24 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-28T07:33:16+09:00",
+    "lastCheckedAt": "2026-12-29T11:01:31+09:00",
     "latestOfficialRound": 1256,
     "recentReconcileCount": 60,
     "changedRounds": [
-      1151,
-      1150
+      1149,
+      1148
     ],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
     "storeStatus": {
-      "1151": "ok-official-json-api:12",
-      "1150": "ok-official-json-api:15"
+      "1149": "ok-official-json-api:12",
+      "1148": "ok-official-json-api:13"
     },
     "storeBackfillBatch": 2,
     "storeBackfillTargets": [
-      1151,
-      1150
+      1149,
+      1148
     ],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
@@ -11568,7 +11568,7 @@
         {
           "name": "행복로또",
           "method": "수동",
-          "address": "부산 사상구 사상로 226 1층"
+          "address": "부산 사상구 사상로 226-1"
         },
         {
           "name": "세븐복권방",
@@ -11578,7 +11578,7 @@
         {
           "name": "대박명당",
           "method": "수동",
-          "address": "경기 양주시 옥정동로5길 6"
+          "address": "경기 양주시 옥정동로5길 6 1층"
         },
         {
           "name": "일등복권",
@@ -11606,14 +11606,9 @@
           "address": "충북 청주시 서원구 대원로 28"
         },
         {
-          "name": "행운복권",
-          "method": "자동",
-          "address": "전남 무안군 영산로 1693 1층"
-        },
-        {
           "name": "로하",
           "method": "반자동",
-          "address": "경남 창원시 의창구 소계로84번길 13-1"
+          "address": "경남 창원시 의창구 소계로84번길 16 101호"
         }
       ],
       "dataSource": {
@@ -11622,8 +11617,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-08T22:58:24+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-29T11:01:31+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
@@ -11669,12 +11664,12 @@
         {
           "name": "진우행운복권방",
           "method": "자동",
-          "address": "경기 광주시 도척로 327 1층"
+          "address": "경기 광주시 도척로 332 1층 5호"
         },
         {
           "name": "행복한사람들 (흥부네)",
           "method": "자동",
-          "address": "경기 광주시 경충대로 763"
+          "address": "경기 광주시 경충대로 1014"
         },
         {
           "name": "대박나라 돼지공주",
@@ -11723,8 +11718,8 @@
         "firstWinnerCount": "pyony-round-page",
         "secondWinnerCount": "pyony-round-page",
         "stores": "dhlottery-official-winning-store-json-api",
-        "storesVerifiedAt": "2026-08-08T22:58:24+09:00",
-        "storesParserVersion": "8.6.0-direct-api-safe-backfill"
+        "storesVerifiedAt": "2026-12-29T11:01:31+09:00",
+        "storesParserVersion": "8.6.1-direct-api-safe-backfill"
       }
     },
     {
