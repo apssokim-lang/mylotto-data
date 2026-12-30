@@ -39,25 +39,16 @@
     "coreCompleteCount": 651,
     "coreIncompleteCount": 582,
     "officialApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
-    "lastCheckedAt": "2026-12-30T08:50:36+09:00",
+    "lastCheckedAt": "2026-12-31T08:52:28+09:00",
     "latestOfficialRound": 1256,
     "recentReconcileCount": 60,
-    "changedRounds": [
-      1147,
-      1146
-    ],
+    "changedRounds": [],
     "officialResultsApi": "https://www.dhlottery.co.kr/lt645/selectPstLt645Info.do",
     "officialWinningStoresPage": "https://www.dhlottery.co.kr/wnprchsplcsrch/home",
     "storeRetryRounds": 4,
-    "storeStatus": {
-      "1147": "ok-official-json-api:7",
-      "1146": "ok-official-json-api:8"
-    },
+    "storeStatus": {},
     "storeBackfillBatch": 2,
-    "storeBackfillTargets": [
-      1147,
-      1146
-    ],
+    "storeBackfillTargets": [],
     "storesParserVersion": "8.6.1-direct-api-safe-backfill",
     "officialWinningStoresApi": "https://www.dhlottery.co.kr/wnprchsplcsrch/selectLtWnShp.do",
     "storeBackfillMinimumRound": 1,
